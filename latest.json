@@ -1,17 +1,17 @@
 {
-  "version": "1.5.9",
+  "version": "1.5.10",
   "app": {
-    "url": "https://github.com/carterariane20/mya-learning/releases/download/v1.5.9/Mya-English-1.5.9.dmg",
-    "sha256": "178f9c174e62dbe13fbf5b0e1ac273b49115197412b794581534786d6a394d07",
-    "size": 3921509
+    "url": "https://github.com/carterariane20/mya-learning/releases/download/v1.5.10/Mya-English-1.5.10.dmg",
+    "sha256": "6573d86c6f0baf4ba2e1ec9b222eed4b38efadc507a620c3ce9d7a034adf42c2",
+    "size": 3917871
   },
   "lessons": [
     {
       "id": 1,
       "name": "01-hello",
       "version": 3,
-      "url": "https://github.com/carterariane20/mya-learning/releases/download/v1.5.9/Mya-Lesson-01-hello.zip",
-      "sha256": "aec6a0cf704ca6de9e6163110c804ef180a3174692e3cc83588d5523f4a1fc04",
+      "url": "https://github.com/carterariane20/mya-learning/releases/download/v1.5.10/Mya-Lesson-01-hello.zip",
+      "sha256": "e50b0d92944c7b0a3e1195ede3a215b4c01e790c6b9d1796a6b1dcc1ff924115",
       "size": 1069915,
       "library": 1
     },
@@ -20,7 +20,7 @@
       "name": "02-happy",
       "version": 5,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-02-happy.zip",
-      "sha256": "fc577abbfc3b43f34e355faea340eae0a8b2ad0a16b51a11b8d1379dd593a0b2",
+      "sha256": "b642a94a932b35648164492a1881bfd7fa7a25bd72d71c3ce6d867ec0d95af34",
       "size": 1286304,
       "library": 1
     },
@@ -29,7 +29,7 @@
       "name": "03-numbers",
       "version": 16,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-03-numbers.zip",
-      "sha256": "13c376097cf61538159fea6934fa9dac67fc4b5c0c3e4f9481a1e3d2ef6ac588",
+      "sha256": "6e80d26420ee9ac0aaf4bec1e87c0f13ec9051f4ac8028fd83d277902654e3a6",
       "size": 1532795,
       "library": 1
     },
@@ -38,7 +38,7 @@
       "name": "04-colors",
       "version": 8,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-04-colors.zip",
-      "sha256": "a7df48e7dc850cf0dcec56ccbb991616dd40d19ae050eb1059e4a7269b0b4fad",
+      "sha256": "f89862928cf45f2ada0178f6852e512919dfbeed2acaae9cdafb333a11920238",
       "size": 1247802,
       "library": 1
     },
@@ -47,7 +47,7 @@
       "name": "05-animals",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-05-animals.zip",
-      "sha256": "4b359bcbea3c0a9e80c5b050518156357b93a168e7d4983aeb1f5ca9aaac38b9",
+      "sha256": "bff6e3901fc443832fc2a42337db8d2e5b48ff866c3c3ee48984a572c508d6a6",
       "size": 1469832,
       "library": 1
     },
@@ -56,7 +56,7 @@
       "name": "06-body",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-06-body.zip",
-      "sha256": "57e81ddf41749f4f63f350d1025e90cd120394e6c7208faa2ba625731a68dc59",
+      "sha256": "d2cfa5c078a08c768bc574fccada7a3a4c71983be94ca287fc2ee5465816c902",
       "size": 2006502,
       "library": 1
     },
@@ -65,7 +65,7 @@
       "name": "07-family",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-07-family.zip",
-      "sha256": "9bb7b7d4fd1834162c1e8e0342fb35f20f18585928f373d3fb8a6ca41ffa6bac",
+      "sha256": "2284ea35d50ef957c66ac2325111fe318d567c2a13df0deece946218f4203fbf",
       "size": 1799518,
       "library": 1
     },
@@ -74,7 +74,7 @@
       "name": "08-food",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-08-food.zip",
-      "sha256": "6790872346467228a1d9077914ccdb1f1db8c166f48f5c46350014ee017a56a7",
+      "sha256": "3b18f2a1172696e39121e1a6cf3ab7a7a3d9e6cc71ce1048bd8e6dfe0ea94611",
       "size": 2208671,
       "library": 1
     },
@@ -83,7 +83,7 @@
       "name": "09-actions",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-09-actions.zip",
-      "sha256": "c602c1e7c6ca5755e84dfe321c124a3ced64ceee95f49510396ff83a3f51b410",
+      "sha256": "9370a8e10c9956fbe6972c189521de6a50f3181ba8c85b7520d49a30feab17ba",
       "size": 1819194,
       "library": 1
     },
@@ -92,7 +92,7 @@
       "name": "10-showtime",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-10-showtime.zip",
-      "sha256": "e27ff009fc395e9fcc33eeca40aa087bcaeb80730b9cd50543a9cf101949da2b",
+      "sha256": "7c2e10c0a222b26bfbb497ec876b803f376b0b92bbf357f6cd602e8e95c1a91b",
       "size": 1625001,
       "library": 1
     },
@@ -101,7 +101,7 @@
       "name": "11-toys",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-11-toys.zip",
-      "sha256": "e2c828f31e775ad53d67936f89fbef0c75955bac5a494d74201d3604ad3abf29",
+      "sha256": "d72902d3c7844fa244c2d5278171492e6ba539dd49ab0916538509c40990400a",
       "size": 2159531,
       "library": 1
     },
@@ -110,7 +110,7 @@
       "name": "12-clothes",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-12-clothes.zip",
-      "sha256": "62ca4fb22811567bd2c15d308e5a3b6a7772d4b1c3b2c58da7e7fdae6a8e6d99",
+      "sha256": "d1dc75cfbbd8353c36c07c71223ccede30096fb28b38bf64563a619fedd92c38",
       "size": 1875189,
       "library": 1
     },
@@ -119,7 +119,7 @@
       "name": "13-have",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-13-have.zip",
-      "sha256": "9085dc81ec79309c47dd3beb8cb4cb871674856e87214693c602798a403f10c4",
+      "sha256": "12060dc90b278976b17b55f30cc2e822a47fc152106d095267459588ca1fdcc6",
       "size": 2016417,
       "library": 1
     },
@@ -128,7 +128,7 @@
       "name": "14-weather",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-14-weather.zip",
-      "sha256": "d56605990fa9d28d4ff97158cb885c315b8c593fdb3585d4c992144a6552500c",
+      "sha256": "83c5f7be1a43d64377d2af2f42b817cde6576ca2e01f9e4ba11d7320c36af809",
       "size": 1935276,
       "library": 1
     },
@@ -137,7 +137,7 @@
       "name": "15-big",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-15-big.zip",
-      "sha256": "b07ceae69b8d1eca73d8226037a4c87292bdf694624ff4850575b49469783464",
+      "sha256": "247023554be354f707f47aa2bb6a11005ef7dc4366ce2f50ff349ff668bc3899",
       "size": 2062912,
       "library": 1
     },
@@ -146,7 +146,7 @@
       "name": "16-ten",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-16-ten.zip",
-      "sha256": "3a6806ed6621fa848a12abc57bb72df3a4c885206d2beecd259d59229244f794",
+      "sha256": "6a0d8d50373e68721018d1f88c85bf561c86b72df7ada311877f4b79b2c0f643",
       "size": 2333794,
       "library": 1
     },
@@ -155,7 +155,7 @@
       "name": "17-in",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-17-in.zip",
-      "sha256": "c6dcae344e2a709252ff8159bea2c748100380c83a0969a84f7601f9eed16657",
+      "sha256": "f1d7a9797c5a92f2c45bbd6ad110c924f2c72004ab669d2aedde92273d35cc27",
       "size": 2106276,
       "library": 1
     },
@@ -164,7 +164,7 @@
       "name": "18-zoo",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-18-zoo.zip",
-      "sha256": "452640d15cc0740617bb5ce4ac0f7457189688531ceefe6e2661699accd949e1",
+      "sha256": "c6a9eeb828b0618e3c9a01b20538b7524c9dc5f4e7900cec9f71e6a88c645861",
       "size": 2192702,
       "library": 1
     },
@@ -173,7 +173,7 @@
       "name": "19-please",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-19-please.zip",
-      "sha256": "3220311932b30b9ee2e2438211bd9d40fd36c93480252b39c3b786ba1aaf0a2a",
+      "sha256": "6f655523de5959a62592854b046d3c2e72e823a59c12c65129b9ecdd3314709c",
       "size": 1928933,
       "library": 1
     },
@@ -182,7 +182,7 @@
       "name": "20-showtime2",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-20-showtime2.zip",
-      "sha256": "e06bc7c8c2e037310eb8ad0cb8cc2012f73010f2e4068038bb92f6c25a40595e",
+      "sha256": "e1ba68d2fe2acbc422f99c8ad23c3fa518f2934b83252bf128690a6a049a6835",
       "size": 2143166,
       "library": 1
     },
@@ -191,11 +191,11 @@
       "name": "21-toys",
       "version": 1,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/lessons/Mya-Lesson-21-toys.zip",
-      "sha256": "2d76920480a78bba31d731f9bc5370d23da0cb346278bc54c594cf2edbb07856",
+      "sha256": "8d2c0d77b16385fc9ad73389c6171acb9b0fb8d98fa6a311fa8308ac779a6afe",
       "size": 1788665,
       "library": 1
     }
   ],
   "library": 1,
-  "sig": "rMaLQa+J91dIetiuYIj11Spz6YcGmepZG9bT7OfYhWMR0D2xsVdAwytCdUlwHuEsWbDgQYUnWgbcJ4NqzFftAw=="
+  "sig": "frtt5N2GrZ5UD/WaD6a775dySrsRMHuOkSDYcf9DUf9e7mhRG2OP2Jm98891YFEOSe8WvdwDIocTO5RAlUTOBQ=="
 }
