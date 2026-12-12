@@ -246,12 +246,12 @@
   "games": [
     {
       "id": "2026-12",
-      "version": 6,
+      "version": 7,
       "url": "https://raw.githubusercontent.com/carterariane20/mya-learning/main/games/Mya-Game-2026-12.zip",
-      "sha256": "f4f4d83b0be89ac800b4ad9a861d22b6328994f9aa285c89badb3ff783b187a0",
-      "size": 2874109,
+      "sha256": "1570b827da1e0e0b405801f4b977fd801c384a64e14f18d71efecbb5a6d02323",
+      "size": 3645325,
       "library": 2
     }
   ],
-  "gamesSig": "JiEsmLAm4di0SwubXGgMcQQd17MlvAlJ12ON1xZgkt3msELT/XhARhvZ6FioolSK77VPnceXy153v5R+lzLdAQ=="
+  "gamesSig": "dWvOzcOcJsffk3LzqCwiA0IXnEc2ghhYxEE2Du5KpDEYVpbuj78AYsEzfDB/IZN9q5NOKwY1td1RT3Jn1tTADQ=="
 }
